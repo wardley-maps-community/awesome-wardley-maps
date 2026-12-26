@@ -184,6 +184,7 @@ Blog posts and other interesting examples of Wardley maps. Ordered by date, newe
 - [Map for Linux](https://map.tranquil.systems/map-for-linux) - GTK4 Linux app to build wardley maps using the `wmap` syntax. AGPLv3.
 - [wmap](https://map.tranquil.systems/cli) - A command line tool to render `wmap` formatted maps to PNG or SVG.
 - [Miragon Wardley Maps Modeler](https://wardley-maps.modeler.miragon.io) - Open-source (MIT) modeler that draws maps on a canvas and keeps them as plain-text `.wmap` / `.owm` files in the OnlineWardleyMaps format, so a map lives in a repository and diffs in pull requests. Runs in the browser without an account and offline, and in VS Code. Online documentation [here](https://miragon.github.io/modeler-suite/modelers/wardley-maps), source on [GitHub](https://github.com/Miragon/modeler-suite).
+- [MapAware](https://mapaware.io/) - A keyboard-first Wardley mapping tool for building clear value chains, modelling evolution, highlighting areas of interest and collaborating in real time on a shared canvas.
 
 ### Doctrine Assessement
 
